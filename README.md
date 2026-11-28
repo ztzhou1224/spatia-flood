@@ -1,14 +1,15 @@
-# spatia-flood (archived; moved into spatia-data)
+# spatia-flood
 
-On 2026-10-09 the owner moved the flood work into
-[spatia-data](https://github.com/ztzhou1224/spatia-data). Everything this repo held is there under
-**`flood/`**: docs, research, review, tests, the viewer and `pipeline/`, which produces the
-`fl_building_first_floor` artefact. It was taken from the newest branch, `claude/zen-wright-m851wi`
-(commit c97b20b, Pinellas r1); `main` and `claude/rules-in-force` are both its ancestors.
+Flood work for Spatia (moved into spatia-data on 2026-10-09).
 
-- User-facing flood layers: `fl_building_first_floor` and its footprint, `fema_flood_zones`,
-  `fema_flood_zones_h3` and `fema_flood_zone_prevalence`. `fema_bfe_context`, `fema_bfe_context_h3` and
-  `fema_firm_panels` are published with `role: dependent` (spatia-data contract 2.30).
-- The `_flood/` artefact prefix in the bucket is unchanged.
+**This repo holds code only.** Its documentation, agent rules, agent memory, skills and commands
+live in [spatia-base](https://github.com/ztzhou1224/spatia-base/tree/main):
 
-This repo's history, up to the move, is in its git log.
+| What | Where in spatia-base |
+|---|---|
+| Docs for this repo | [`docs/repos/spatia-flood/`](https://github.com/ztzhou1224/spatia-base/tree/main/docs/repos/spatia-flood) |
+| Agent rules (the old `CLAUDE.md` / `AGENTS.md`) | [`agents/repos/spatia-flood/`](https://github.com/ztzhou1224/spatia-base/tree/main/agents/repos/spatia-flood) |
+| Every Markdown file that used to be here, verbatim, same paths | [`docs/archive/spatia-flood/`](https://github.com/ztzhou1224/spatia-base/tree/main/docs/archive/spatia-flood) |
+
+A code comment that cites a doc (for example `docs/plans/….md` or `DEPLOY.md`) means that path
+under `spatia-base/docs/archive/spatia-flood/`.
